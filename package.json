@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "bot": "node --max-http-header-size=80000 bot.js"
   },
   "keywords": [],
   "author": "",

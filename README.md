@@ -28,7 +28,7 @@ The bot has couple requirements before it can be used:
 
 ## Start
 
-To start the bot, just type _node bot.js_ in console.
+To start the bot, type `npm run bot` in the terminal.
 
 ## Other Notable Things
 

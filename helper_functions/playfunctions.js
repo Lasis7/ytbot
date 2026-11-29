@@ -11,6 +11,8 @@ function playNextSong(audioState) {
   console.clear();
 
   const ytdlp = spawn('yt-dlp', [
+    '--js-runtimes',
+    'node',
     '-f',
     'bestaudio',
     '-o',
